@@ -1,102 +1,45 @@
 # Omar Hossam
 
-### Graphic Designer · 3D & Visual Design · Creative Advertising
+### Graphic Designer · Advertising & Visual Design
 
-I build visual experiences that combine creative direction, strong composition and production-aware design — from 3D visuals and Photoshop artwork to product campaigns and print layouts.
+I create visual designs with a focus on composition, product advertising, Photoshop compositing, print layouts, and production-aware artwork.
 
-**[Explore my portfolio ↗](https://omarhossam67p-ctrl.github.io/)** · **[View my Behance ↗](https://www.behance.net/omarhosaam67)**
+🌐 [Portfolio Website](https://omarhossam67p-ctrl.github.io/) · 🎨 [Behance](https://www.behance.net/omarhosaam67)
 
 ---
 
-## Selected work
+## Selected Work
 
-<table>
-  <tr>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/the-walking-castle.webp" alt="The Walking Castle — surreal Photoshop composition" width="100%">
-      </a>
-      <strong>01 · The Walking Castle</strong><br>
-      <sub>Surreal compositing & visual storytelling</sub>
-    </td>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558759/LUMA-Lunch-Box-Social-Media-Advertising-Campaign">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/luma-lunch-box.webp" alt="LUMA Lunch Box — product advertising campaign" width="100%">
-      </a>
-      <strong>02 · LUMA Lunch Box</strong><br>
-      <sub>Product advertising campaign</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558623/The-Spirit-of-Egypt-Abu-Auf-Coffee-Packaging">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/the-spirit-of-egypt.webp" alt="The Spirit of Egypt — coffee packaging concept" width="100%">
-      </a>
-      <strong>03 · The Spirit of Egypt</strong><br>
-      <sub>Packaging & advertising concept</sub>
-    </td>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255645567/Mercedes-AMG-GT-Vertical-Typography-Masking-Poster">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/mercedes-amg-gt.webp" alt="Mercedes-AMG GT — automotive poster" width="100%">
-      </a>
-      <strong>04 · Mercedes-AMG GT</strong><br>
-      <sub>Automotive poster & typography</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558853/Hot-Fresh-Burger-Concept-Food-Poster">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/hot-and-fresh.webp" alt="Hot and Fresh — food advertising concept" width="100%">
-      </a>
-      <strong>05 · Hot & Fresh</strong><br>
-      <sub>Food advertising concept</sub>
-    </td>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558333/Premium-Cold-Coffee">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/premium-cold-coffee.webp" alt="Premium Cold Coffee — product visual" width="100%">
-      </a>
-      <strong>06 · Premium Cold Coffee</strong><br>
-      <sub>Product visual development</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558715/Dream-Work-Arrive-Conceptual-Photo-Manipulation">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/dream-work-arrive.webp" alt="Dream Work Arrive — conceptual photo manipulation" width="100%">
-      </a>
-      <strong>07 · Dream. Work. Arrive.</strong><br>
-      <sub>Conceptual photo manipulation</sub>
-    </td>
-    <td width="50%">
-      <a href="https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept">
-        <img src="https://omarhossam67p-ctrl.github.io/assets/projects/stal-global-business.webp" alt="Stal Global Business — corporate brochure" width="100%">
-      </a>
-      <strong>08 · Stal Global Business</strong><br>
-      <sub>Corporate print & layout design</sub>
-    </td>
-  </tr>
-</table>
+[![The Walking Castle](https://omarhossam67p-ctrl.github.io/assets/projects/the-walking-castle.webp)](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation)
 
-## What I do
+| Project | Type |
+|---|---|
+| [The Walking Castle](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation) | Photoshop compositing & visual storytelling |
+| [LUMA Lunch Box](https://www.behance.net/gallery/255558759/LUMA-Lunch-Box-Social-Media-Advertising-Campaign) | Product advertising campaign |
+| [The Spirit of Egypt](https://www.behance.net/gallery/255558623/The-Spirit-of-Egypt-Abu-Auf-Coffee-Packaging) | Packaging & advertising concept |
+| [Mercedes-AMG GT](https://www.behance.net/gallery/255645567/Mercedes-AMG-GT-Vertical-Typography-Masking-Poster) | Automotive poster & typography |
+| [Hot & Fresh](https://www.behance.net/gallery/255558853/Hot-Fresh-Burger-Concept-Food-Poster) | Advertising concept |
+| [Premium Cold Coffee](https://www.behance.net/gallery/255558333/Premium-Cold-Coffee) | Product visual |
+| [Dream. Work. Arrive.](https://www.behance.net/gallery/255558715/Dream-Work-Arrive-Conceptual-Photo-Manipulation) | Photo manipulation |
+| [Stal Global Business](https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept) | Corporate print layout |
+| [Matn Magazine](https://www.behance.net/gallery/259138477/Matn-Magazine-Cover-Back-Page-Design) | Editorial design |
 
-- 3D and graphic design
-- Product advertising and campaign visuals
-- Photoshop compositing and photo manipulation
+## What I Do
+
+- Graphic design & advertising
+- Product visual development
+- Photoshop compositing & photo manipulation
 - Social media creatives and promotional artwork
-- Editorial, brochure and print layout design
-- Presentation renders and production-ready artwork
+- Print, editorial and brochure layouts
+- Production-aware artwork and design adaptation
+- Medal & merchandise artwork preparation
 
-## Creative toolkit
+## Creative Toolkit
 
-**Adobe Photoshop** · **Adobe InDesign** · **Adobe Premiere Pro** · **Meta Ads**
-
-## Let's connect
-
-Open to creative collaborations, freelance projects and graphic design opportunities.
-
-- **Portfolio:** [omarhossam67p-ctrl.github.io](https://omarhossam67p-ctrl.github.io/)
-- **Behance:** [behance.net/omarhosaam67](https://www.behance.net/omarhosaam67)
+Adobe Photoshop · Adobe Illustrator · Adobe InDesign · Adobe Premiere Pro · Meta Ads
 
 ---
 
-<sub>Selected visual design work by Omar Hossam.</sub>
+### Open to Graphic Design Opportunities & Creative Collaborations
+
+[Portfolio](https://omarhossam67p-ctrl.github.io/) · [Behance](https://www.behance.net/omarhosaam67)
