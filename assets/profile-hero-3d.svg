@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Omar Hossam — Visual Designer</title>
+<desc id="desc">Animated 3D-inspired orbital sculpture with glowing lime and violet rings, a rotating geometric core and floating particles.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#080c10"/><stop offset=".58" stop-color="#10191b"/><stop offset="1" stop-color="#090d11"/></linearGradient>
+  <linearGradient id="titleGrad" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#f4f7ed"/><stop offset=".55" stop-color="#dfff9b"/><stop offset="1" stop-color="#c8ff45"/></linearGradient>
+  <linearGradient id="limeGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f2ffb3"/><stop offset=".25" stop-color="#c8ff45"/><stop offset=".68" stop-color="#6c9b2e"/><stop offset="1" stop-color="#263d1b"/></linearGradient>
+  <linearGradient id="violetGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e1d9ff"/><stop offset=".35" stop-color="#a18cff"/><stop offset="1" stop-color="#433a80"/></linearGradient>
+  <linearGradient id="cyanGrad" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#c4f5ff"/><stop offset=".45" stop-color="#68c9dc"/><stop offset="1" stop-color="#24566d"/></linearGradient>
+  <radialGradient id="sphere" cx=".28" cy=".2" r=".82"><stop stop-color="#efffc1"/><stop offset=".16" stop-color="#b1df56"/><stop offset=".43" stop-color="#52752f"/><stop offset=".72" stop-color="#1b2c22"/><stop offset="1" stop-color="#070d10"/></radialGradient>
+  <radialGradient id="aura"><stop stop-color="#c8ff45" stop-opacity=".21"/><stop offset=".43" stop-color="#9d82ff" stop-opacity=".10"/><stop offset="1" stop-color="#0b1114" stop-opacity="0"/></radialGradient>
+  <filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <filter id="softGlow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="17"/></filter>
+  <filter id="shadow" x="-80%" y="-80%" width="260%" height="260%"><feGaussianBlur in="SourceAlpha" stdDeviation="13"/><feOffset dy="14"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse"><path d="M36 0H0V36" fill="none" stroke="#b7d3c4" stroke-opacity=".065" stroke-width="1"/></pattern>
+  <clipPath id="sphereClip"><circle cx="930" cy="211" r="83"/></clipPath>
+</defs>
+<rect width="1200" height="430" rx="22" fill="url(#bg)"/>
+<rect width="1200" height="430" rx="22" fill="url(#grid)"/>
+<path d="M0 340H1200" stroke="#d1e4d7" stroke-opacity=".08"/>
+<circle cx="927" cy="211" r="206" fill="url(#aura)"/>
+<circle cx="927" cy="211" r="147" fill="#c8ff45" opacity=".055" filter="url(#softGlow)"/>
+<!-- left-side typography -->
+<g font-family="Arial,Helvetica,sans-serif">
+  <circle cx="83" cy="83" r="4" fill="#c8ff45" filter="url(#glow)"><animate attributeName="opacity" values="1;.3;1" dur="2s" repeatCount="indefinite"/></circle>
+  <text x="99" y="88" fill="#aebbb2" font-size="13" letter-spacing="3.3">INDEPENDENT VISUAL DESIGNER</text>
+  <path d="M82 116H518" stroke="#c8ff45" stroke-opacity=".55"/>
+  <text x="78" y="207" fill="url(#titleGrad)" font-size="76" font-weight="800" letter-spacing="-4">OMAR</text>
+  <text x="78" y="283" fill="#f3f6ee" font-size="76" font-weight="800" letter-spacing="-4">HOSSAM<tspan fill="#c8ff45">.</tspan></text>
+  <text x="83" y="326" fill="#b1bdb4" font-size="15" letter-spacing="2.5">GRAPHIC DESIGN  /  3D  /  VISUAL STORYTELLING</text>
+  <text x="83" y="376" fill="#7f9187" font-size="11" letter-spacing="2.4">CAIRO, EGYPT</text>
+  <text x="505" y="376" fill="#7f9187" font-size="11" letter-spacing="2.4" text-anchor="end">IDEAS INTO FORM  ✳</text>
+</g>
+<!-- orbit geometry -->
+<g transform="translate(930 211)">
+  <ellipse rx="184" ry="65" fill="none" stroke="#c8ff45" stroke-opacity=".58" stroke-width="1.6" transform="rotate(-27)">
+    <animateTransform attributeName="transform" type="rotate" from="-27" to="333" dur="24s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="158" ry="83" fill="none" stroke="#a18cff" stroke-opacity=".66" stroke-width="1.2" transform="rotate(55)">
+    <animateTransform attributeName="transform" type="rotate" from="55" to="-305" dur="31s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="205" ry="48" fill="none" stroke="#82d8e7" stroke-opacity=".3" stroke-width="1" transform="rotate(78)">
+    <animateTransform attributeName="transform" type="rotate" from="78" to="438" dur="38s" repeatCount="indefinite"/>
+  </ellipse>
+  <ellipse rx="123" ry="123" fill="none" stroke="#f2f5ec" stroke-opacity=".12" stroke-width="1" stroke-dasharray="2 9">
+    <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="55s" repeatCount="indefinite"/>
+  </ellipse>
+  <!-- central dimensional sphere -->
+  <circle r="89" fill="#c8ff45" opacity=".13" filter="url(#softGlow)"/>
+  <circle r="83" fill="url(#sphere)" stroke="#d6ff92" stroke-opacity=".48" stroke-width="1.2" filter="url(#shadow)"/>
+  <g clip-path="url(#sphereClip)">
+    <ellipse cx="-18" cy="-28" rx="112" ry="42" fill="none" stroke="#edffca" stroke-opacity=".46" stroke-width="3" transform="rotate(-28)">
+      <animateTransform attributeName="transform" type="rotate" from="-28" to="332" dur="18s" repeatCount="indefinite"/>
+    </ellipse>
+    <ellipse cx="15" cy="5" rx="105" ry="58" fill="none" stroke="#a7e84b" stroke-opacity=".45" stroke-width="2" transform="rotate(60)">
+      <animateTransform attributeName="transform" type="rotate" from="60" to="-300" dur="14s" repeatCount="indefinite"/>
+    </ellipse>
+    <path d="M-100 0Q-5 -65 95 -20M-100 40Q-6 -18 100 25M-80 72Q0 19 85 63" fill="none" stroke="#efffc4" stroke-opacity=".22" stroke-width="1.2"/>
+    <ellipse cx="-33" cy="-51" rx="30" ry="12" fill="#fff" opacity=".27" transform="rotate(-31)"/>
+    <path d="M-90 -25Q-48 -104 29 -79" fill="none" stroke="#f5ffd9" stroke-opacity=".65" stroke-width="3" stroke-linecap="round"/>
+    <path d="M-100 70L100 -70" stroke="#07110a" stroke-opacity=".13" stroke-width="22"/>
+  </g>
+  <circle cx="-26" cy="-49" r="8" fill="#fff" opacity=".48" filter="url(#glow)"/>
+  <!-- orbiting 3D satellite: three faces and a moving axis -->
+  <g>
+    <animateMotion dur="9s" repeatCount="indefinite" rotate="auto" path="M 0,-164 C 90,-170 168,-80 164,0 C 160,90 78,161 0,164 C -90,170 -168,80 -164,0 C -160,-90 -78,-161 0,-164 Z"/>
+    <g transform="scale(.8)">
+      <path d="M0 -20L19 -9L0 2L-19 -9Z" fill="#eeffd0" stroke="#fff" stroke-opacity=".5"/>
+      <path d="M-19 -9L0 2V25L-19 14Z" fill="#709b37" stroke="#c8ff45" stroke-opacity=".8"/>
+      <path d="M0 2L19 -9V14L0 25Z" fill="#c8ff45" stroke="#efffc6" stroke-opacity=".7"/>
+      <circle r="3" fill="#fff"/>
+    </g>
+  </g>
+  <!-- satellites -->
+  <circle cx="0" cy="-184" r="5" fill="#c8ff45" filter="url(#glow)"><animate attributeName="r" values="4;7;4" dur="2.8s" repeatCount="indefinite"/></circle>
+  <circle cx="178" cy="19" r="4" fill="#a18cff" filter="url(#glow)"><animate attributeName="opacity" values=".3;1;.3" dur="2.1s" repeatCount="indefinite"/></circle>
+  <circle cx="-151" cy="85" r="3.5" fill="#82d8e7" filter="url(#glow)"><animate attributeName="r" values="2.5;5;2.5" dur="3.2s" repeatCount="indefinite"/></circle>
+  <path d="M-6 -211L6 -211M0 -217V-205M198 0H210M204 -6V6" stroke="#c8ff45" stroke-opacity=".65"/>
+</g>
+<!-- peripheral particles -->
+<g fill="#c8ff45">
+  <circle cx="736" cy="94" r="2"><animate attributeName="opacity" values=".2;1;.2" dur="2.4s" repeatCount="indefinite"/></circle>
+  <circle cx="1107" cy="102" r="2"><animate attributeName="opacity" values="1;.2;1" dur="3s" repeatCount="indefinite"/></circle>
+  <circle cx="1085" cy="327" r="2.5"><animate attributeName="r" values="1.5;3.5;1.5" dur="2.2s" repeatCount="indefinite"/></circle>
+  <circle cx="790" cy="330" r="1.8"><animate attributeName="opacity" values=".15;.85;.15" dur="3.4s" repeatCount="indefinite"/></circle>
+</g>
+<g stroke="#9eb4a5" stroke-opacity=".2" fill="none"><path d="M700 54h35m-17 -17v35M1110 365h42m-21 -21v42"/><circle cx="744" cy="370" r="3"/><circle cx="1130" cy="61" r="3"/></g>
+<rect x="1" y="1" width="1198" height="428" rx="21" fill="none" stroke="#d6f1df" stroke-opacity=".17"/>
+</svg>
