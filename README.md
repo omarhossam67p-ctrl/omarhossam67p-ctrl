@@ -1,7 +1,7 @@
 <div align="center">
-  <img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — animated 3D visual designer banner" width="100%" />
+  <img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — animated creative portfolio banner" width="100%" />
   <br/>
-  <h3>VISUAL DESIGNER · 3D & GRAPHICS · CREATIVE PROBLEM SOLVER</h3>
+  <h3>GRAPHIC DESIGNER · VIDEO EDITOR · JUNIOR MEDIA BUYER</h3>
   <p><img src="https://img.shields.io/badge/VISUAL%20IDENTITY-MONOCHROME%20CHROME-111111?style=for-the-badge&labelColor=000000" alt="Monochrome chrome visual identity"/></p>
   <p>
     <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-30363d?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
@@ -21,7 +21,7 @@
 
 ## 01 / ABOUT ME
 
-Hey, I'm **Omar Hossam** — a visual designer working across graphic design, 3D and graphics, advertising, and production artwork.
+Hey, I'm **Omar Hossam** — a graphic designer and video editor with a developing practice in media buying, advertising, and production artwork.
 
 I enjoy turning ideas into clear, memorable visuals. My work moves between imaginative Photoshop composites, product advertising, typography-led posters, editorial layouts, and manufacturing-aware artwork for medals and metal merchandise.
 
@@ -35,6 +35,10 @@ I enjoy turning ideas into clear, memorable visuals. My work moves between imagi
 </div>
 
 ## 02 / SELECTED PROJECTS
+
+[![The Walking Castle](https://omarhossam67p-ctrl.github.io/assets/projects/the-walking-castle.webp)](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation)
+
+**Featured work — The Walking Castle** · Surreal compositing and visual storytelling.
 
 A selection of real projects from my portfolio. Open any title to see the original case study.
 
@@ -67,13 +71,21 @@ The live portfolio now features a real-time Three.js WebGL Torus Knot with a pol
 
 **Core practice**
 
-Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals · Typography · Editorial Design · Print Production · Medal & Coin Artwork
+Photoshop Compositing · Advertising Design · Video Editing · Product Visuals · Typography · Editorial Design · Print Production · Medal & Coin Artwork
 
 <div align="center">
   <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
 </div>
 
-## 04 / GITHUB ACTIVITY
+## 04 / CREATIVE FOCUS
+
+**Graphic Design** — advertising, compositing, editorial and production artwork.
+
+**Video Editing** — visual storytelling and editing.
+
+**Junior Media Buying** — developing skills in campaign planning and performance analysis.
+
+## 05 / GITHUB ACTIVITY
 
 <div align="center">
   <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D7DCE2&icon_color=858C96&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
@@ -87,7 +99,9 @@ Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals 
   <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
 </div>
 
-## 05 / LET'S CONNECT
+## 06 / LET'S CONNECT
+
+[LinkedIn — professional profile](https://www.linkedin.com/in/omar-hossam-401741433)
 
 Have a project, a creative challenge, or an opportunity in mind? I'd be glad to hear from you.
 
