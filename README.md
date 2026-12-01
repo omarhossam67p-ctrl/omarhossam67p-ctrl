@@ -5,12 +5,12 @@
   <p><img src="https://img.shields.io/badge/VISUAL%20IDENTITY-MONOCHROME%20CHROME-111111?style=for-the-badge&labelColor=000000" alt="Monochrome chrome visual identity"/></p>
   <p>
     <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
-    <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-c8ff45?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
-    <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's%20talk-a18cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+    <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-d7dce2?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
+    <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's%20talk-858c96?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   </p>
   <p>
     <img src="https://img.shields.io/badge/BASED%20IN-Cairo%2C%20Egypt-151b1f?style=flat-square" alt="Based in Cairo, Egypt"/>
-    <img src="https://img.shields.io/badge/FOCUS-Visual%20Design-c8ff45?style=flat-square&labelColor=151b1f" alt="Visual design focus"/>
+    <img src="https://img.shields.io/badge/FOCUS-Visual%20Design-d7dce2?style=flat-square&labelColor=151b1f" alt="Visual design focus"/>
     <img src="https://img.shields.io/badge/STATUS-Open%20to%20creative%20work-151b1f?style=flat-square" alt="Open to creative work"/>
   </p>
 </div>
@@ -78,11 +78,11 @@ Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals 
 ## 04 / GITHUB ACTIVITY
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C8FF45&icon_color=A18CFF&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarhossam67p-ctrl&layout=compact&hide_border=true&bg_color=0D1117&title_color=C8FF45&text_color=E6EDF3" alt="Most used public repository languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D7DCE2&icon_color=858C96&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarhossam67p-ctrl&layout=compact&hide_border=true&bg_color=0D1117&title_color=D7DCE2&text_color=E6EDF3" alt="Most used public repository languages" />
 </div>
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=omarhossam67p-ctrl&hide_border=true&background=0D1117&ring=C8FF45&fire=A18CFF&currStreakLabel=C8FF45&sideLabels=E6EDF3&dates=8A9690&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak statistics" width="70%"/>
+  <img src="https://streak-stats.demolab.com?user=omarhossam67p-ctrl&hide_border=true&background=0D1117&ring=D7DCE2&fire=858C96&currStreakLabel=D7DCE2&sideLabels=E6EDF3&dates=8A9690&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak statistics" width="70%"/>
 </div>
 
 <div align="center">
@@ -99,8 +99,8 @@ Have a project, a creative challenge, or an opportunity in mind? I'd be glad to 
 
 <div align="center">
   <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Explore%20my%20work-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Explore my Behance"/></a>
-  <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-c8ff45?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit portfolio website"/></a>
-  <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-a18cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/></a>
+  <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-d7dce2?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit portfolio website"/></a>
+  <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-858c96?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/></a>
 </div>
 
 <div align="center">
