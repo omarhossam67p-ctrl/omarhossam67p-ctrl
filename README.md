@@ -1,52 +1,84 @@
-# Omar Hossam
+<div align="center">
+  <img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — animated 3D visual designer banner" width="100%" />
+  <br/>
+  <h3>VISUAL DESIGNER · 3D & GRAPHICS · CREATIVE PROBLEM SOLVER</h3>
+  <p>
+    <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
+    <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-c8ff45?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
+    <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's%20talk-a18cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  </p>
+  <p>
+    <img src="https://img.shields.io/badge/BASED%20IN-Cairo%2C%20Egypt-151b1f?style=flat-square" alt="Based in Cairo, Egypt"/>
+    <img src="https://img.shields.io/badge/FOCUS-Visual%20Design-c8ff45?style=flat-square&labelColor=151b1f" alt="Visual design focus"/>
+    <img src="https://img.shields.io/badge/STATUS-Open%20to%20creative%20work-151b1f?style=flat-square" alt="Open to creative work"/>
+  </p>
+</div>
 
-### Mid-Level Graphic Designer · Photoshop · Advertising · Production Artwork
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated 3D creative process divider" width="100%"/>
+</div>
 
-I create visual design work focused on strong composition, product advertising, Photoshop compositing, print/editorial layouts, and manufacturing-oriented artwork.
+## 01 / ABOUT ME
 
-🌐 **[Portfolio Website](https://omarhossam67p-ctrl.github.io/)** · 🎨 **[Behance Portfolio](https://www.behance.net/omarhosaam67)**
+Hey, I'm **Omar Hossam** — a visual designer working across graphic design, 3D and graphics, advertising, and production artwork.
 
----
+I enjoy turning ideas into clear, memorable visuals. My work moves between imaginative Photoshop composites, product advertising, typography-led posters, editorial layouts, and manufacturing-aware artwork for medals and metal merchandise.
 
-## Featured Projects
+- **Creative direction:** visual concepts, references, composition, and storytelling.
+- **Image making:** Photoshop compositing, masking, retouching, and product visuals.
+- **Design systems:** typography, layout, advertising campaigns, and print.
+- **Production detail:** medal and coin artwork, enamel colour separation, and metal-area preparation.
 
-| Project | Discipline |
-|---|---|
-| [The Walking Castle](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation) | Photoshop compositing & visual storytelling |
-| [LUMA Lunch Box](https://www.behance.net/gallery/255558759/LUMA-Lunch-Box-Social-Media-Advertising-Campaign) | Product advertising campaign |
-| [The Spirit of Egypt](https://www.behance.net/gallery/255558623/The-Spirit-of-Egypt-Abu-Auf-Coffee-Packaging) | Packaging & advertising concept |
-| [Mercedes-AMG GT](https://www.behance.net/gallery/255645567/Mercedes-AMG-GT-Vertical-Typography-Masking-Poster) | Poster design & typography |
-| [Hot & Fresh](https://www.behance.net/gallery/255558853/Hot-Fresh-Burger-Concept-Food-Poster) | Advertising poster |
-| [Premium Cold Coffee](https://www.behance.net/gallery/255558333/Premium-Cold-Coffee) | Product visual development |
-| [Dream. Work. Arrive.](https://www.behance.net/gallery/255558715/Dream-Work-Arrive-Conceptual-Photo-Manipulation) | Photo manipulation |
-| [Stal Global Business](https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept) | Corporate print layout |
-| [Matn Magazine](https://www.behance.net/gallery/259138477/Matn-Magazine-Cover-Back-Page-Design) | Editorial design |
+## 02 / SELECTED PROJECTS
 
-## Production Artwork Experience
+A selection of real projects from my portfolio. Open any title to see the original case study.
 
-Custom medal, coin, and metal-merchandise artwork prepared for production: Photoshop artwork cleanup, enamel colour separation, metal-area detailing, manufacturing-aware refinements, and front/back layouts.
+| PROJECT | CREATIVE FOCUS | VIEW |
+|:--|:--|:--:|
+| **The Walking Castle** | Surreal Photoshop compositing & visual storytelling | [↗ Behance](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation) |
+| **LUMA Lunch Box** | Product advertising & social campaign | [↗ Behance](https://www.behance.net/gallery/255558759/LUMA-Lunch-Box-Social-Media-Advertising-Campaign) |
+| **The Spirit of Egypt** | Egyptian-inspired packaging & advertising concept | [↗ Behance](https://www.behance.net/gallery/255558623/The-Spirit-of-Egypt-Abu-Auf-Coffee-Packaging) |
+| **Mercedes-AMG GT** | Automotive poster, typography & masking | [↗ Behance](https://www.behance.net/gallery/255645567/Mercedes-AMG-GT-Vertical-Typography-Masking-Poster) |
+| **Hot & Fresh** | Food advertising poster concept | [↗ Behance](https://www.behance.net/gallery/255558853/Hot-Fresh-Burger-Concept-Food-Poster) |
+| **Premium Cold Coffee** | Product visual development | [↗ Behance](https://www.behance.net/gallery/255558333/Premium-Cold-Coffee) |
+| **Dream. Work. Arrive.** | Conceptual photo manipulation | [↗ Behance](https://www.behance.net/gallery/255558715/Dream-Work-Arrive-Conceptual-Photo-Manipulation) |
+| **Stal Global Business** | Corporate brochure & print layout | [↗ Behance](https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept) |
+| **Matn Magazine** | Editorial cover & back-page design | [↗ Behance](https://www.behance.net/gallery/259138477/Matn-Magazine-Cover-Back-Page-Design) |
 
-**A focused medal-design case study is currently in progress** and will be published when its presentation images are complete.
+## 03 / CREATIVE TOOLKIT
 
-## Skills
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,github,git,vscode&theme=dark" alt="Photoshop, Illustrator, Premiere Pro, After Effects, GitHub, Git and VS Code" />
+</div>
 
-- Photoshop compositing, masking, photo manipulation, and retouching
-- Advertising and campaign creatives
-- Product visuals and promotional artwork
-- Custom medal/coin and metal-merchandise production artwork
-- Enamel colour separation and metal-area preparation
-- Social media creatives
-- Print, editorial, and brochure design
-- Typography, layout, and visual storytelling
+**Core practice**
 
-## Tools
+Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals · Typography · Editorial Design · Print Production · Medal & Coin Artwork
 
-Adobe Photoshop · Adobe Illustrator · Adobe InDesign · Adobe Premiere Pro
+## 04 / GITHUB ACTIVITY
 
-**Additional knowledge:** Meta Ads and digital marketing fundamentals.
+<div align="center">
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=C8FF45&icon_color=A18CFF&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarhossam67p-ctrl&layout=compact&hide_border=true&bg_color=0D1117&title_color=C8FF45&text_color=E6EDF3" alt="Most used public repository languages" />
+</div>
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=omarhossam67p-ctrl&hide_border=true&background=0D1117&ring=C8FF45&fire=A18CFF&currStreakLabel=C8FF45&sideLabels=E6EDF3&dates=8A9690&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak statistics" width="70%"/>
+</div>
 
----
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated 3D orbital divider" width="100%"/>
+</div>
 
-### Open to Graphic Design Opportunities & Creative Collaborations
+## 05 / LET'S CONNECT
 
-[Portfolio Website](https://omarhossam67p-ctrl.github.io/) · [Behance](https://www.behance.net/omarhosaam67)
+Have a project, a creative challenge, or an opportunity in mind? I'd be glad to hear from you.
+
+<div align="center">
+  <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Explore%20my%20work-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Explore my Behance"/></a>
+  <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-c8ff45?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit portfolio website"/></a>
+  <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-a18cff?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/></a>
+</div>
+
+<div align="center">
+  <sub>DESIGNED WITH INTENTION · BUILT WITH MOTION · © OMAR HOSSAM</sub>
+</div>
