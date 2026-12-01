@@ -4,7 +4,7 @@
   <h3>VISUAL DESIGNER · 3D & GRAPHICS · CREATIVE PROBLEM SOLVER</h3>
   <p><img src="https://img.shields.io/badge/VISUAL%20IDENTITY-MONOCHROME%20CHROME-111111?style=for-the-badge&labelColor=000000" alt="Monochrome chrome visual identity"/></p>
   <p>
-    <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
+    <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-30363d?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
     <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-d7dce2?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
     <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's%20talk-858c96?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   </p>
@@ -13,10 +13,6 @@
     <img src="https://img.shields.io/badge/FOCUS-Visual%20Design-d7dce2?style=flat-square&labelColor=151b1f" alt="Visual design focus"/>
     <img src="https://img.shields.io/badge/STATUS-Open%20to%20creative%20work-151b1f?style=flat-square" alt="Open to creative work"/>
   </p>
-</div>
-
-<div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated 3D creative process divider" width="100%"/>
 </div>
 
 <div align="center">
@@ -60,11 +56,13 @@ A selection of real projects from my portfolio. Open any title to see the origin
 
 ## 03 / CREATIVE TOOLKIT
 
+The live portfolio now features a real-time Three.js WebGL Torus Knot with a polished silver physical material, procedural reflections, pointer response, and a pause control. The profile artwork keeps a lightweight animated SVG version for GitHub compatibility.
+
 <div align="center">
-  <img src="https://img.shields.io/badge/Adobe%20Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Adobe Photoshop"/>
-  <img src="https://img.shields.io/badge/Adobe%20Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00" alt="Adobe Illustrator"/>
-  <img src="https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366" alt="Adobe InDesign"/>
-  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-00005B?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF" alt="Adobe Premiere Pro"/>
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-30363d?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"/>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-30363d?style=for-the-badge&logo=adobeillustrator&logoColor=white" alt="Adobe Illustrator"/>
+  <img src="https://img.shields.io/badge/Adobe%20InDesign-30363d?style=for-the-badge&logo=adobeindesign&logoColor=white" alt="Adobe InDesign"/>
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-30363d?style=for-the-badge&logo=adobepremierepro&logoColor=white" alt="Adobe Premiere Pro"/>
 </div>
 
 **Core practice**
@@ -86,10 +84,6 @@ Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals 
 </div>
 
 <div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated 3D orbital divider" width="100%"/>
-</div>
-
-<div align="center">
   <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
 </div>
 
@@ -98,7 +92,7 @@ Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals 
 Have a project, a creative challenge, or an opportunity in mind? I'd be glad to hear from you.
 
 <div align="center">
-  <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Explore%20my%20work-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Explore my Behance"/></a>
+  <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Explore%20my%20work-30363d?style=for-the-badge&logo=behance&logoColor=white" alt="Explore my Behance"/></a>
   <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Visit%20website-d7dce2?style=for-the-badge&logo=googlechrome&logoColor=black" alt="Visit portfolio website"/></a>
   <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Contact%20me-858c96?style=for-the-badge&logo=gmail&logoColor=white" alt="Contact by email"/></a>
 </div>
