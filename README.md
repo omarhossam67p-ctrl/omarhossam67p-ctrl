@@ -2,6 +2,7 @@
   <img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — animated 3D visual designer banner" width="100%" />
   <br/>
   <h3>VISUAL DESIGNER · 3D & GRAPHICS · CREATIVE PROBLEM SOLVER</h3>
+  <p><img src="https://img.shields.io/badge/VISUAL%20IDENTITY-MONOCHROME%20CHROME-111111?style=for-the-badge&labelColor=000000" alt="Monochrome chrome visual identity"/></p>
   <p>
     <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-1769ff?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
     <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-c8ff45?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
@@ -18,6 +19,10 @@
   <img src="./assets/motion-divider.svg" alt="Animated 3D creative process divider" width="100%"/>
 </div>
 
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+</div>
+
 ## 01 / ABOUT ME
 
 Hey, I'm **Omar Hossam** — a visual designer working across graphic design, 3D and graphics, advertising, and production artwork.
@@ -28,6 +33,10 @@ I enjoy turning ideas into clear, memorable visuals. My work moves between imagi
 - **Image making:** Photoshop compositing, masking, retouching, and product visuals.
 - **Design systems:** typography, layout, advertising campaigns, and print.
 - **Production detail:** medal and coin artwork, enamel colour separation, and metal-area preparation.
+
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+</div>
 
 ## 02 / SELECTED PROJECTS
 
@@ -45,6 +54,10 @@ A selection of real projects from my portfolio. Open any title to see the origin
 | **Stal Global Business** | Corporate brochure & print layout | [↗ Behance](https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept) |
 | **Matn Magazine** | Editorial cover & back-page design | [↗ Behance](https://www.behance.net/gallery/259138477/Matn-Magazine-Cover-Back-Page-Design) |
 
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+</div>
+
 ## 03 / CREATIVE TOOLKIT
 
 <div align="center">
@@ -58,6 +71,10 @@ A selection of real projects from my portfolio. Open any title to see the origin
 
 Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals · Typography · Editorial Design · Print Production · Medal & Coin Artwork
 
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+</div>
+
 ## 04 / GITHUB ACTIVITY
 
 <div align="center">
@@ -70,6 +87,10 @@ Photoshop Compositing · Advertising Design · 3D & Graphics · Product Visuals 
 
 <div align="center">
   <img src="./assets/motion-divider.svg" alt="Animated 3D orbital divider" width="100%"/>
+</div>
+
+<div align="center">
+  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
 </div>
 
 ## 05 / LET'S CONNECT
