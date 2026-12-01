@@ -48,7 +48,10 @@ A selection of real projects from my portfolio. Open any title to see the origin
 ## 03 / CREATIVE TOOLKIT
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ps,ai,pr,ae,github,git,vscode&theme=dark" alt="Photoshop, Illustrator, Premiere Pro, After Effects, GitHub, Git and VS Code" />
+  <img src="https://img.shields.io/badge/Adobe%20Photoshop-001E36?style=for-the-badge&logo=adobephotoshop&logoColor=31A8FF" alt="Adobe Photoshop"/>
+  <img src="https://img.shields.io/badge/Adobe%20Illustrator-330000?style=for-the-badge&logo=adobeillustrator&logoColor=FF9A00" alt="Adobe Illustrator"/>
+  <img src="https://img.shields.io/badge/Adobe%20InDesign-49021F?style=for-the-badge&logo=adobeindesign&logoColor=FF3366" alt="Adobe InDesign"/>
+  <img src="https://img.shields.io/badge/Adobe%20Premiere%20Pro-00005B?style=for-the-badge&logo=adobepremierepro&logoColor=9999FF" alt="Adobe Premiere Pro"/>
 </div>
 
 **Core practice**
