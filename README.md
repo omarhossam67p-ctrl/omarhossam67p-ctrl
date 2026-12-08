@@ -1,25 +1,33 @@
 <div align="center">
-  <img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — animated creative portfolio banner" width="100%" />
-  <br/>
-  <h3>GRAPHIC DESIGNER · VIDEO EDITOR · JUNIOR MEDIA BUYER</h3>
-  <p><img src="https://img.shields.io/badge/VISUAL%20IDENTITY-MONOCHROME%20CHROME-111111?style=for-the-badge&labelColor=000000" alt="Monochrome chrome visual identity"/></p>
-  <p>
-    <a href="https://www.behance.net/omarhosaam67"><img src="https://img.shields.io/badge/BEHANCE-Portfolio-30363d?style=for-the-badge&logo=behance&logoColor=white" alt="Behance portfolio"/></a>
-    <a href="https://omarhossam67p-ctrl.github.io/"><img src="https://img.shields.io/badge/PORTFOLIO-Explore-d7dce2?style=for-the-badge&logo=vercel&logoColor=black" alt="Portfolio website"/></a>
-    <a href="mailto:omarhossam67p@gmail.com"><img src="https://img.shields.io/badge/EMAIL-Let's%20talk-858c96?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-  </p>
-  <p>
-    <img src="https://img.shields.io/badge/BASED%20IN-Cairo%2C%20Egypt-151b1f?style=flat-square" alt="Based in Cairo, Egypt"/>
-    <img src="https://img.shields.io/badge/FOCUS-Visual%20Design-d7dce2?style=flat-square&labelColor=151b1f" alt="Visual design focus"/>
-    <img src="https://img.shields.io/badge/STATUS-Open%20to%20creative%20work-151b1f?style=flat-square" alt="Open to creative work"/>
-  </p>
+  <a href="https://omarhossam67p-ctrl.github.io/"><img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — The Visual Archive" width="100%"/></a>
+  <p><strong>GRAPHIC DESIGNER · VIDEO EDITOR · JUNIOR MEDIA BUYER</strong></p>
+  <p><a href="https://omarhossam67p-ctrl.github.io/">PORTFOLIO ↗</a> &nbsp; / &nbsp; <a href="https://www.behance.net/omarhosaam67">BEHANCE ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/omar-hossam-401741433">LINKEDIN ↗</a> &nbsp; / &nbsp; <a href="mailto:omarhossam67p@gmail.com">CONTACT ↗</a></p>
 </div>
 
-<div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
-</div>
+## 01 / THE VISUAL ARCHIVE
 
-## 01 / ABOUT ME
+**10 projects · 14 visual previews · Cairo, Egypt**
+
+### Griffon Webstudios / Five social media concepts
+
+Recruitment design assessment; not a commissioned client campaign. [Explore the full project ↗](https://omarhossam67p-ctrl.github.io/project-10.html)
+
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-1.jpg"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-1.jpg" alt="Concept 01" width="100%"/><br/><strong>Concept 01</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-2.jpg"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-2.jpg" alt="Concept 02" width="100%"/><br/><strong>Concept 02</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-3.jpg"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-3.jpg" alt="Concept 03" width="100%"/><br/><strong>Concept 03</strong></a></td></tr>
+<tr><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-4.jpg"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-4.jpg" alt="Concept 04" width="100%"/><br/><strong>Concept 04</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-5.jpg"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/griffon/post-5.jpg" alt="Concept 05" width="100%"/><br/><strong>Concept 05</strong></a></td></tr>
+</table>
+
+### More from the archive
+
+<table>
+<tr><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-1.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/the-walking-castle.webp" alt="The Walking Castle" width="100%"/><br/><strong>The Walking Castle</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-2.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/luma-lunch-box.webp" alt="LUMA Lunch Box" width="100%"/><br/><strong>LUMA Lunch Box</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-3.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/the-spirit-of-egypt.webp" alt="The Spirit of Egypt" width="100%"/><br/><strong>The Spirit of Egypt</strong></a></td></tr>
+<tr><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-4.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/mercedes-amg-gt.webp" alt="Mercedes-AMG GT" width="100%"/><br/><strong>Mercedes-AMG GT</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-5.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/hot-and-fresh.webp" alt="Hot &amp; Fresh" width="100%"/><br/><strong>Hot &amp; Fresh</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-6.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/premium-cold-coffee.webp" alt="Premium Cold Coffee" width="100%"/><br/><strong>Premium Cold Coffee</strong></a></td></tr>
+<tr><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-7.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/dream-work-arrive.webp" alt="Dream. Work. Arrive." width="100%"/><br/><strong>Dream. Work. Arrive.</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-8.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/stal-global-business.webp" alt="Stal Global Business" width="100%"/><br/><strong>Stal Global Business</strong></a></td><td width="33%" align="center" valign="top"><a href="https://omarhossam67p-ctrl.github.io/project-9.html"><img src="https://omarhossam67p-ctrl.github.io/assets/projects/matn-magazine-cover.webp" alt="Matn Magazine" width="100%"/><br/><strong>Matn Magazine</strong></a></td></tr>
+</table>
+
+[**ENTER THE COMPLETE PORTFOLIO ↗**](https://omarhossam67p-ctrl.github.io/)
+
+## 02 / THE DESIGNER
 
 Hey, I'm **Omar Hossam** — a graphic designer and video editor with a developing practice in media buying, advertising, and production artwork.
 
@@ -34,33 +42,9 @@ I enjoy turning ideas into clear, memorable visuals. My work moves between imagi
   <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
 </div>
 
-## 02 / SELECTED PROJECTS
-
-[![The Walking Castle](https://omarhossam67p-ctrl.github.io/assets/projects/the-walking-castle.webp)](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation)
-
-**Featured work — The Walking Castle** · Surreal compositing and visual storytelling.
-
-A selection of real projects from my portfolio. Open any title to see the original case study.
-
-| PROJECT | CREATIVE FOCUS | VIEW |
-|:--|:--|:--:|
-| **The Walking Castle** | Surreal Photoshop compositing & visual storytelling | [↗ Behance](https://www.behance.net/gallery/255277605/The-Walking-Castle-Surreal-Photoshop-Manipulation) |
-| **LUMA Lunch Box** | Product advertising & social campaign | [↗ Behance](https://www.behance.net/gallery/255558759/LUMA-Lunch-Box-Social-Media-Advertising-Campaign) |
-| **The Spirit of Egypt** | Egyptian-inspired packaging & advertising concept | [↗ Behance](https://www.behance.net/gallery/255558623/The-Spirit-of-Egypt-Abu-Auf-Coffee-Packaging) |
-| **Mercedes-AMG GT** | Automotive poster, typography & masking | [↗ Behance](https://www.behance.net/gallery/255645567/Mercedes-AMG-GT-Vertical-Typography-Masking-Poster) |
-| **Hot & Fresh** | Food advertising poster concept | [↗ Behance](https://www.behance.net/gallery/255558853/Hot-Fresh-Burger-Concept-Food-Poster) |
-| **Premium Cold Coffee** | Product visual development | [↗ Behance](https://www.behance.net/gallery/255558333/Premium-Cold-Coffee) |
-| **Dream. Work. Arrive.** | Conceptual photo manipulation | [↗ Behance](https://www.behance.net/gallery/255558715/Dream-Work-Arrive-Conceptual-Photo-Manipulation) |
-| **Stal Global Business** | Corporate brochure & print layout | [↗ Behance](https://www.behance.net/gallery/255558415/Stal-Global-Business-Branding-Concept) |
-| **Matn Magazine** | Editorial cover & back-page design | [↗ Behance](https://www.behance.net/gallery/259138477/Matn-Magazine-Cover-Back-Page-Design) |
-
-<div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
-</div>
-
 ## 03 / CREATIVE TOOLKIT
 
-The live portfolio now features a real-time Three.js WebGL Torus Knot with a polished silver physical material, procedural reflections, pointer response, and a pause control. The profile artwork keeps a lightweight animated SVG version for GitHub compatibility.
+The live portfolio brings the archive together through cinematic typography, interactive motion and real-time WebGL sculpture.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-30363d?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"/>
@@ -74,7 +58,7 @@ The live portfolio now features a real-time Three.js WebGL Torus Knot with a pol
 Photoshop Compositing · Advertising Design · Video Editing · Product Visuals · Typography · Editorial Design · Print Production · Medal & Coin Artwork
 
 <div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+  <img src="./assets/motion-divider.svg" alt="Animated section divider" width="100%"/>
 </div>
 
 ## 04 / CREATIVE FOCUS
@@ -88,15 +72,15 @@ Photoshop Compositing · Advertising Design · Video Editing · Product Visuals 
 ## 05 / GITHUB ACTIVITY
 
 <div align="center">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D7DCE2&icon_color=858C96&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
-  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarhossam67p-ctrl&layout=compact&hide_border=true&bg_color=0D1117&title_color=D7DCE2&text_color=E6EDF3" alt="Most used public repository languages" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api?username=omarhossam67p-ctrl&show_icons=true&hide_border=true&bg_color=0D1117&title_color=D6B477&icon_color=9F8054&text_color=E6EDF3&rank_icon=github" alt="GitHub profile statistics" />
+  <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=omarhossam67p-ctrl&layout=compact&hide_border=true&bg_color=0D1117&title_color=D6B477&text_color=E6EDF3" alt="Most used public repository languages" />
 </div>
 <div align="center">
-  <img src="https://streak-stats.demolab.com?user=omarhossam67p-ctrl&hide_border=true&background=0D1117&ring=D7DCE2&fire=858C96&currStreakLabel=D7DCE2&sideLabels=E6EDF3&dates=8A9690&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak statistics" width="70%"/>
+  <img src="https://streak-stats.demolab.com?user=omarhossam67p-ctrl&hide_border=true&background=0D1117&ring=D6B477&fire=9F8054&currStreakLabel=D6B477&sideLabels=E6EDF3&dates=8A9690&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub contribution streak statistics" width="70%"/>
 </div>
 
 <div align="center">
-  <img src="./assets/motion-divider.svg" alt="Animated chrome section divider" width="100%"/>
+  <img src="./assets/motion-divider.svg" alt="Animated section divider" width="100%"/>
 </div>
 
 ## 06 / LET'S CONNECT
