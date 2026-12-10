@@ -6,6 +6,10 @@
 
 ## 01 / THE VISUAL ARCHIVE
 
+**Selected highlights:** [The Walking Castle — compositing](https://omarhossam67p-ctrl.github.io/project-1.html) · [LUMA Lunch Box — advertising](https://omarhossam67p-ctrl.github.io/project-2.html) · [Matn Magazine — editorial](https://omarhossam67p-ctrl.github.io/project-9.html)
+
+[Explore production artwork workflow ↗](https://omarhossam67p-ctrl.github.io/#production) · [Arabic portfolio ↗](https://omarhossam67p-ctrl.github.io/ar.html)
+
 **10 projects · 14 visual previews · Cairo, Egypt**
 
 ### Griffon Webstudios / Five social media concepts
@@ -44,7 +48,7 @@ I enjoy turning ideas into clear, memorable visuals. My work moves between imagi
 
 ## 03 / CREATIVE TOOLKIT
 
-The live portfolio brings the archive together through cinematic typography, interactive motion and real-time WebGL sculpture.
+The live portfolio brings the archive together through cinematic typography, interactive motion and real-time WebGL monogram seal.
 
 <div align="center">
   <img src="https://img.shields.io/badge/Adobe%20Photoshop-30363d?style=for-the-badge&logo=adobephotoshop&logoColor=white" alt="Adobe Photoshop"/>
