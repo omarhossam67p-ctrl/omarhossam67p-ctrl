@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://omarhossam67p-ctrl.github.io/"><img src="./assets/profile-hero-3d.svg" alt="Omar Hossam — The Visual Archive" width="100%"/></a>
-  <p><strong>GRAPHIC DESIGNER · VIDEO EDITOR · JUNIOR MEDIA BUYER</strong></p>
+  <p><strong>GRAPHIC DESIGNER · VIDEO EDITING · JUNIOR MEDIA BUYING</strong></p>
   <p><a href="https://omarhossam67p-ctrl.github.io/">PORTFOLIO ↗</a> &nbsp; / &nbsp; <a href="https://www.behance.net/omarhosaam67">BEHANCE ↗</a> &nbsp; / &nbsp; <a href="https://www.linkedin.com/in/omar-hossam-401741433">LINKEDIN ↗</a> &nbsp; / &nbsp; <a href="mailto:omarhossam67p@gmail.com">CONTACT ↗</a> &nbsp; / &nbsp; <a href="https://wa.me/201127313726">WHATSAPP ↗</a> &nbsp; / &nbsp; <a href="https://omarhossam67p-ctrl.github.io/Omar-Hossam.pdf">DOWNLOAD CV ↓</a></p>
 </div>
 
