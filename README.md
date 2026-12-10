@@ -33,7 +33,7 @@ Recruitment design assessment; not a commissioned client campaign. [Explore the 
 
 ## 02 / THE DESIGNER
 
-Hey, I'm **Omar Hossam** — a graphic designer and video editor with a developing practice in media buying, advertising, and production artwork.
+Hey, I'm **Omar Hossam** — a graphic designer based in Cairo, with additional skills in video editing and a developing practice in media buying. My design work includes advertising and production artwork.
 
 I enjoy turning ideas into clear, memorable visuals. My work moves between imaginative Photoshop composites, product advertising, typography-led posters, editorial layouts, and manufacturing-aware artwork for medals and metal merchandise.
 
